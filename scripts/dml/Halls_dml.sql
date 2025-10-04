@@ -1,0 +1,16 @@
+INSERT INTO Halls (name, capacity) VALUES
+('Hall 1', 200),
+('Hall 2', 150),
+('Hall 3', 100),
+('Hall 4', 250),
+('Hall 5', 180),
+('Hall 6', 120),
+('Hall 7', 300),
+('Hall 8', 130),
+('Hall 9', 170),
+('Hall 10', 220),
+('Hall 11', 160),
+('Hall 12', 140),
+('Hall 13', 190),
+('Hall 14', 280),
+('Hall 15', 240);
